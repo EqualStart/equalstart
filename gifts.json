@@ -661,5 +661,18 @@
     "pickup_date": "2026-12-14",
     "pickup_place": "ПВЗ Озон",
     "status": "Получен в ПВЗ"
+  },
+  {
+    "id": "0052",
+    "gift": "Фен для волос",
+    "city": "Омск",
+    "institution": "Дом детства «Радуга»",
+    "age": 15,
+    "birthday": "01-17",
+    "price": 1778,
+    "currency": "RUB",
+    "pickup_date": "2026-12-14",
+    "pickup_place": "ПВЗ Wildberries",
+    "status": "Получен в ПВЗ"
   }
 ]
