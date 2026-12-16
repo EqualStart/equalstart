@@ -674,5 +674,18 @@
     "pickup_date": "2026-12-14",
     "pickup_place": "ПВЗ Wildberries",
     "status": "Получен в ПВЗ"
+  },
+  {
+    "id": "0053",
+    "gift": "Джинсы и набор накладных ресниц Hellash",
+    "city": "Омск",
+    "institution": "Дом детства «Радуга»",
+    "age": 15,
+    "birthday": "12-30",
+    "price": 2023,
+    "currency": "RUB",
+    "pickup_date": "2026-12-14",
+    "pickup_place": "ПВЗ Озон",
+    "status": "Ресницы получены 14 декабря. Джинсы ожидаются."
   }
 ]
