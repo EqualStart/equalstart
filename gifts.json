@@ -687,5 +687,18 @@
     "pickup_date": "2026-12-14",
     "pickup_place": "ПВЗ Озон",
     "status": "Ресницы получены 14 декабря. Джинсы ожидаются."
+  },
+  {
+    "id": "0054",
+    "gift": "Аккумуляторная дрель-шуруповёрт Bosch",
+    "city": "Омск",
+    "institution": "Дом детства «Радуга»",
+    "age": 17,
+    "birthday": "01-28",
+    "price": 5083,
+    "currency": "RUB",
+    "pickup_date": "2026-12-16",
+    "pickup_place": "ПВЗ Wildberries",
+    "status": "Получен в ПВЗ"
   }
 ]
