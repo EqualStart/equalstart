@@ -700,5 +700,18 @@
     "pickup_date": "2026-12-16",
     "pickup_place": "ПВЗ Wildberries",
     "status": "Получен в ПВЗ"
+  },
+  {
+    "id": "0055",
+    "gift": "Шорты и футболка",
+    "city": "Омск",
+    "institution": "Дом детства «Радуга»",
+    "age": 14,
+    "birthday": "01-29",
+    "price": 1677,
+    "currency": "RUB",
+    "pickup_date": "2026-12-18",
+    "pickup_place": "ПВЗ Wildberries",
+    "status": "Получен частично. Футболку получили 18 декабря, шорты ещё ждут."
   }
 ]
